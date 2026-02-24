@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Collaborative Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Collaborative Notes</h1>
+    <input id="docId" placeholder="Enter Document ID"/>
+    <button onclick="joinDoc()">Join Document</button>
+  </div>
+
+  <script>
+    function joinDoc() {
+      const id = document.getElementById("docId").value;
+      if (!id) return alert("Please enter Document ID");
+      window.location.href = `editor.html?doc=${id}`;
+    }
+  </script>
+
+</body>
+</html>
